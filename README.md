@@ -1,3 +1,5 @@
+
+
 # ebpf Profiling CUDA Runtime/Driver libs
 A kernel-level GPU event tracing system uses eBPF to capture CUDA runtime behaviors (memory management, kernel launches, data transfers, synchronization), enabling performance optimization for DNN/LLM training and inference. 
 
@@ -8,7 +10,7 @@ A kernel-level GPU event tracing system uses eBPF to capture CUDA runtime behavi
 python cudaProfiler.py
 # pytorch
 python test.py
-# output: logfile.txt，result: chrome_trace.json. chrome searching to visualize: chrome://tracing/。
+# output: ./logfile.txt，result: chrome_trace.json. chrome searching to visualize: chrome://tracing/。
 python tracing_format.py
 # auto process file logfile.txt，timing fresh to get Figure，result is trace_mem.png
 python trace_mem.py
